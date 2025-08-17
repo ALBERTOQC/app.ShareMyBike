@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.TAREA3_ALBERTO_QUISMONDO_CARBONELL" parent="Base.Theme.TAREA3_ALBERTO_QUISMONDO_CARBONELL">
+        <!-- Transparent system bars for edge-to-edge. -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+    </style>
+
+    <!-- Estilo personalizado para el calendario -->
+    <style name="miCalendario" parent="Theme.AppCompat">
+        <!-- Color para la bola selectora y el día actual -->
+        <item name="colorControlActivated">@color/blue_700</item>
+        <!-- Color principal para el texto -->
+        <item name="android:textColorPrimary">@color/black</item>
+    </style>
+    <style name="miCalendarioDiasMes" parent="android:TextAppearance.DeviceDefault.Medium">
+        <!-- Color del texto para días del selector -->
+        <item name="android:textColor">@drawable/selector_fecha</item>
+
+    </style>
+
+    <style name="miCalendarioDiasSemana" parent="android:TextAppearance.DeviceDefault.Medium">
+        <!-- Color texto para días semana -->
+        <item name="android:textColor">@color/gris</item>
+    </style>
+</resources>

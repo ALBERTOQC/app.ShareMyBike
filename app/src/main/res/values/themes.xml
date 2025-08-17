@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TAREA3_ALBERTO_QUISMONDO_CARBONELL" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.TAREA3_ALBERTO_QUISMONDO_CARBONELL" parent="Base.Theme.TAREA3_ALBERTO_QUISMONDO_CARBONELL" />
+</resources>
